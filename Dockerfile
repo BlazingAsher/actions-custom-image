@@ -7,6 +7,7 @@ ARG ASK_VERSION=0.0.1
 
 # Build it
 RUN apt-get update && apt-get install -y --no-install-recommends \
+    netavark \
     buildah \
     wget \
     jq \
